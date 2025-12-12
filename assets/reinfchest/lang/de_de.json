@@ -1,0 +1,22 @@
+{
+  "container.reinfchest.copperChest": "Kupfertruhe",
+  "container.reinfchest.ironChest": "Eisentruhe",
+  "container.reinfchest.goldChest": "Goldtruhe",
+  "container.reinfchest.diamondChest": "Diamanttruhe",
+  "container.reinfchest.netheriteChest": "Netherittruhe",
+  "container.reinfchest.copperChestDouble": "Große Kupfertruhe",
+  "container.reinfchest.ironChestDouble": "Große Eisentruhe",
+  "container.reinfchest.goldChestDouble": "Große Goldtruhe",
+  "container.reinfchest.diamondChestDouble": "Große Diamanttruhe",
+  "container.reinfchest.netheriteChestDouble": "Große Netherittruhe",
+  "block.reinfchest.copper_chest": "Kupfertruhe",
+  "block.reinfchest.iron_chest": "Eisentruhe",
+  "block.reinfchest.gold_chest": "Goldtruhe",
+  "block.reinfchest.diamond_chest": "Diamanttruhe",
+  "block.reinfchest.netherite_chest": "Netherittruhe",
+  "stat.reinfchest.open_copper_chest": "Kupfertruhen Geöffnet",
+  "stat.reinfchest.open_iron_chest": "Eisentruhen Geöffnet",
+  "stat.reinfchest.open_gold_chest": "Goldtruhen Geöffnet",
+  "stat.reinfchest.open_diamond_chest": "Diamanttruhen Geöffnet",
+  "stat.reinfchest.open_netherite_chest": "Netherittruhen Geöffnet"
+}
